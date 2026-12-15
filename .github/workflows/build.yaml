@@ -8,13 +8,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     permissions:
-      checks: write
-      pull-requests: write
-      actions: write
       contents: write
-      deployments: write
-      security-events: write
-      packages: write
     strategy:
       matrix:
         node-version: [20.x]
