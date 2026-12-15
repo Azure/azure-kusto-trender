@@ -100,7 +100,7 @@
     };
     function createElement(type, value) {
       const element = document.createElement(type);
-      element.innerHTML = value;
+      element.textContent = value;
       return element;
     }
 
@@ -113,7 +113,7 @@
 
         headers.forEach((header) => {
           var headerCell = document.createElement("th");
-          headerCell.innerHTML = header;
+          headerCell.textContent = header;
           headerRow.appendChild(headerCell);
         });
       }
@@ -121,7 +121,7 @@
       rows.forEach((values) => {
         const row = table.insertRow();
         values.forEach((value) => {
-          row.insertCell().innerHTML = value;
+          row.insertCell().textContent = value;
         });
       });
 
