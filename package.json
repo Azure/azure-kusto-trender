@@ -24,7 +24,7 @@
         "post-build": "npm run copy-package && npm run copy-readme"
     },
     "devDependencies": {
-        "@playwright/test": "^1.55.0",
+        "@playwright/test": "^1.61.1",
         "@rollup/plugin-commonjs": "^28.0.2",
         "@rollup/plugin-json": "^6.1.0",
         "@rollup/plugin-node-resolve": "^16.0.0",
